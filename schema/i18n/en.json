@@ -1,0 +1,8 @@
+{
+  "plugin.mailinabox-dns.name": "Mail-in-a-Box",
+  "plugin.mailinabox-dns.description": "ACME DNS-01 via Mail-in-a-Box.",
+  "plugin.mailinabox-dns.access.email": "User email",
+  "plugin.mailinabox-dns.access.password": "User password",
+  "plugin.mailinabox-dns.access.baseUrl": "Base API URL (ex: https://box.example.com)",
+  "plugin.mailinabox-dns.config.httpTimeout": "API request timeout in seconds"
+}

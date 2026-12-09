@@ -1,0 +1,8 @@
+{
+  "plugin.mailinabox-dns.name": "Mail-in-a-Box",
+  "plugin.mailinabox-dns.description": "通过 Mail-in-a-Box 完成 ACME DNS-01 验证。",
+  "plugin.mailinabox-dns.access.email": "邮箱",
+  "plugin.mailinabox-dns.access.password": "密码",
+  "plugin.mailinabox-dns.access.baseUrl": "基础 URL",
+  "plugin.mailinabox-dns.config.httpTimeout": "HTTP 超时"
+}

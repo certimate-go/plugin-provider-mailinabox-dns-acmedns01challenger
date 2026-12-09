@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "mailinabox-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "email",
+        "valueType": "text",
+        "labelKey": "plugin.mailinabox-dns.access.email",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.mailinabox-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "baseUrl",
+        "valueType": "text",
+        "labelKey": "plugin.mailinabox-dns.access.baseUrl",
+        "required": true,
+        "inputType": "url"
+      }
+    ]
+  }
+}
